@@ -1,41 +1,6 @@
 {
   "days": [
     {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 3,
-      "level": 1
-    },
-    {
       "date": "2025-12-07",
       "count": 5,
       "level": 1
@@ -1852,19 +1817,24 @@
     },
     {
       "date": "2026-12-05",
-      "count": 27,
+      "count": 28,
       "level": 3
+    },
+    {
+      "date": "2026-12-06",
+      "count": 8,
+      "level": 1
     }
   ],
   "stats": {
     "username": "arnavsao",
-    "total": 839,
-    "current_streak": 4,
+    "total": 845,
+    "current_streak": 5,
     "longest_streak": 94,
     "best_day": {
       "date": "2026-11-19",
       "count": 52
     },
-    "num_days": 371
+    "num_days": 365
   }
 }
