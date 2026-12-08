@@ -1363,7 +1363,7 @@
     {
       "date": "2026-09-05",
       "count": 31,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-09-06",
@@ -1378,7 +1378,7 @@
     {
       "date": "2026-09-08",
       "count": 45,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-09-09",
@@ -1388,7 +1388,7 @@
     {
       "date": "2026-09-10",
       "count": 37,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-09-11",
@@ -1408,7 +1408,7 @@
     {
       "date": "2026-09-14",
       "count": 19,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-09-15",
@@ -1428,7 +1428,7 @@
     {
       "date": "2026-09-18",
       "count": 27,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-09-19",
@@ -1503,7 +1503,7 @@
     {
       "date": "2026-10-03",
       "count": 22,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-10-04",
@@ -1663,12 +1663,12 @@
     {
       "date": "2026-11-04",
       "count": 44,
-      "level": 4
+      "level": 2
     },
     {
       "date": "2026-11-05",
       "count": 20,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-06",
@@ -1723,7 +1723,7 @@
     {
       "date": "2026-11-16",
       "count": 17,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-17",
@@ -1738,7 +1738,7 @@
     {
       "date": "2026-11-19",
       "count": 52,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-11-20",
@@ -1812,29 +1812,39 @@
     },
     {
       "date": "2026-12-04",
-      "count": 34,
-      "level": 3
+      "count": 77,
+      "level": 4
     },
     {
       "date": "2026-12-05",
-      "count": 28,
-      "level": 3
+      "count": 89,
+      "level": 4
     },
     {
       "date": "2026-12-06",
-      "count": 8,
+      "count": 59,
+      "level": 3
+    },
+    {
+      "date": "2026-12-07",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-08",
+      "count": 2,
       "level": 1
     }
   ],
   "stats": {
     "username": "arnavsao",
-    "total": 845,
-    "current_streak": 5,
+    "total": 1004,
+    "current_streak": 7,
     "longest_streak": 94,
     "best_day": {
-      "date": "2026-11-19",
-      "count": 52
+      "date": "2026-12-05",
+      "count": 89
     },
-    "num_days": 365
+    "num_days": 367
   }
 }
