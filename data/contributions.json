@@ -1,41 +1,6 @@
 {
   "days": [
     {
-      "date": "2025-12-07",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 6,
-      "level": 1
-    },
-    {
-      "date": "2025-12-13",
-      "count": 1,
-      "level": 1
-    },
-    {
       "date": "2025-12-14",
       "count": 1,
       "level": 1
@@ -1742,7 +1707,7 @@
     },
     {
       "date": "2026-11-20",
-      "count": 2,
+      "count": 4,
       "level": 1
     },
     {
@@ -1822,18 +1787,18 @@
     },
     {
       "date": "2026-12-06",
-      "count": 59,
+      "count": 65,
       "level": 3
     },
     {
       "date": "2026-12-07",
-      "count": 4,
-      "level": 1
+      "count": 32,
+      "level": 2
     },
     {
       "date": "2026-12-08",
-      "count": 7,
-      "level": 1
+      "count": 47,
+      "level": 3
     },
     {
       "date": "2026-12-09",
@@ -1852,19 +1817,24 @@
     },
     {
       "date": "2026-12-12",
-      "count": 1,
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 20,
       "level": 1
     }
   ],
   "stats": {
     "username": "arnavsao",
-    "total": 1026,
-    "current_streak": 11,
+    "total": 1112,
+    "current_streak": 12,
     "longest_streak": 94,
     "best_day": {
       "date": "2026-12-05",
       "count": 89
     },
-    "num_days": 371
+    "num_days": 365
   }
 }
