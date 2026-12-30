@@ -1832,19 +1832,24 @@
     },
     {
       "date": "2026-12-29",
-      "count": 12,
+      "count": 15,
+      "level": 1
+    },
+    {
+      "date": "2026-12-30",
+      "count": 6,
       "level": 1
     }
   ],
   "stats": {
     "username": "arnavsao",
-    "total": 1134,
-    "current_streak": 28,
+    "total": 1143,
+    "current_streak": 29,
     "longest_streak": 94,
     "best_day": {
       "date": "2026-12-05",
       "count": 89
     },
-    "num_days": 367
+    "num_days": 368
   }
 }
