@@ -1847,19 +1847,24 @@
     },
     {
       "date": "2027-01-01",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2027-01-02",
       "count": 0,
       "level": 0
     }
   ],
   "stats": {
     "username": "arnavsao",
-    "total": 1145,
-    "current_streak": 30,
+    "total": 1146,
+    "current_streak": 31,
     "longest_streak": 94,
     "best_day": {
       "date": "2026-12-05",
       "count": 89
     },
-    "num_days": 370
+    "num_days": 371
   }
 }
